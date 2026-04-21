@@ -1,0 +1,91 @@
+﻿Número pedido;Data;Cidade Comprador;UF Comprador;Produto;Cor;Tamanho;SKU;Un;Quantidade;Valor Unitário;Valor Total;Total Pedido;Valor Frete Pedido;Valor Desconto Pedido;Outras despesas
+36;12/02/2025;São José do Rio Preto;SP;Camiseta 5 ;Winter Hazel;G;F9WQ4MBAN-winter-hazel-g;UN;1,00;78,92;78,92;78,93;0,01;0,00;0,00
+37;12/02/2025;São José do Rio Preto;SP;Camiseta 5 ;Winter Hazel;GG;F9WQ4MBAN-winter-hazel-gg;UN;1,00;78,92;78,92;78,93;0,01;0,00;0,00
+39;17/02/2025;Mirangaba;BA;Camiseta 5 ;Winter Hazel;G;F9WQ4MBAN-winter-hazel-g;UN;1,00;78,92;78,92;189,01;34,10;8,15;0,00
+39;17/02/2025;Mirangaba;BA;Camiseta 3 ;Rosewood;G;V6Z4K6DD8-rosewood-g;UN;1,00;84,14;84,14;189,01;34,10;8,15;0,00
+40;19/02/2025;Barra Mansa;RJ;Camiseta 5 ;Winter Hazel;GG;F9WQ4MBAN-winter-hazel-gg;UN;1,00;81,18;81,18;103,89;43,00;20,29;0,00
+42;19/02/2025;Avaré;SP;Camiseta 4 ;Preto;G;89FWN5UNR-preto-g;UN;1,00;92,10;92,10;110,10;18,00;0,00;0,00
+43;22/02/2025;Barra Mansa;RJ;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;112,75;112,75;145,13;43,66;11,28;0,00
+44;03/03/2025;Uraí;PR;Camiseta 5 ;Winter Hazel;M;F9WQ4MBAN-winter-hazel-m;UN;1,00;90,20;90,20;105,34;24,16;9,02;0,00
+45;10/03/2025;Campinas;SP;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;90,20;90,20;101,78;20,60;9,02;0,00
+46;11/03/2025;Paracatu;MG;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;90,20;90,20;130,77;49,59;9,02;0,00
+47;18/03/2025;Campinas;SP;Camiseta 1 ;Aths Special;P;84LEAW8C4-aths-special-p;UN;1,00;120,20;120,20;240,40;0,00;0,00;0,00
+47;18/03/2025;Campinas;SP;Camiseta 3 ;Rosewood;P;V6Z4K6DD8-rosewood-p;UN;1,00;120,20;120,20;240,40;0,00;0,00;0,00
+50;30/03/2025;São Paulo;SP;Camiseta 6 ;Birch;M;DB5QCHY2N-birch-m;UN;1,00;90,20;90,20;165,67;21,35;36,08;0,00
+50;30/03/2025;São Paulo;SP;Camiseta 5 ;Winter Hazel;M;F9WQ4MBAN-winter-hazel-m;UN;1,00;90,20;90,20;165,67;21,35;36,08;0,00
+51;01/04/2025;Santana de Parnaíba;SP;Camiseta 6 ;Winter Hazel;P;DB5QCHY2N-winter-hazel-p;UN;1,00;0,00;0,00;0,00;0,00;0,00;0,00
+52;03/04/2025;São José do Rio Preto;SP;Camiseta 4 ;Preto;G;89FWN5UNR-preto-g;UN;1,00;124,65;124,65;106,59;0,01;18,07;0,00
+53;14/04/2025;São Paulo;SP;Camiseta 4 ;Preto;GG;89FWN5UNR-preto-gg;UN;1,00;124,65;124,65;162,81;0,00;63,31;0,00
+53;14/04/2025;São Paulo;SP;Camiseta 5 ;Winter Hazel;GG;F9WQ4MBAN-winter-hazel-gg;UN;1,00;101,47;101,47;162,81;0,00;63,31;0,00
+55;17/04/2025;Ribeirão Preto;SP;Camiseta 6 ;Winter Hazel;G;DB5QCHY2N-winter-hazel-g;UN;1,00;101,47;101,47;150,95;0,00;58,70;0,00
+55;17/04/2025;Ribeirão Preto;SP;Camiseta 3 ;Rosewood;G;V6Z4K6DD8-rosewood-g;UN;1,00;108,18;108,18;150,95;0,00;58,70;0,00
+56;23/04/2025;Guarulhos;SP;Camiseta 3 ;Aths Special;G;V6Z4K6DD8-aths-special-g;UN;1,00;108,18;108,18;105,28;22,04;24,94;0,00
+58;04/05/2025;Sete Lagoas;MG;Camiseta 5 ;Rosewood;P;F9WQ4MBAN-rosewood-p;UN;1,00;101,47;101,47;78,08;0,00;23,39;0,00
+60;18/05/2025;Andradas;MG;Camiseta 2 ;Preto;G;4HGUZV2ZG-preto-g;UN;1,00;88,70;88,70;75,84;0,00;12,86;0,00
+61;21/05/2025;Poços de Caldas;MG;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;79,90;79,90;68,31;0,00;11,59;0,00
+62;24/05/2025;Beberibe;CE;Camiseta 6 ;Birch;GG;DB5QCHY2N-birch-gg;UN;1,00;79,90;79,90;281,38;0,00;47,72;0,00
+62;24/05/2025;Beberibe;CE;Camiseta 6 ;Birch;M;DB5QCHY2N-birch-m;UN;1,00;79,90;79,90;281,38;0,00;47,72;0,00
+62;24/05/2025;Beberibe;CE;Camiseta 1 ;Preto;M;84LEAW8C4-preto-m;UN;1,00;84,65;84,65;281,38;0,00;47,72;0,00
+62;24/05/2025;Beberibe;CE;Camiseta 1 ;Preto;GG;84LEAW8C4-preto-gg;UN;1,00;84,65;84,65;281,38;0,00;47,72;0,00
+64;25/05/2025;São Paulo;SP;Camiseta 2 ;Aths Special;P;4HGUZV2ZG-aths-special-p;UN;1,00;88,70;88,70;151,74;0,00;16,86;0,00
+64;25/05/2025;São Paulo;SP;Camiseta 5 ;Winter Hazel;M;F9WQ4MBAN-winter-hazel-m;UN;1,00;79,90;79,90;151,74;0,00;16,86;0,00
+65;29/05/2025;São José dos Campos;SP;Camiseta 5 ;Rosewood;PP;F9WQ4MBAN-rosewood-pp;UN;1,00;79,90;79,90;159,80;0,00;0,00;0,00
+65;29/05/2025;São José dos Campos;SP;Camiseta 6 ;Birch;PP;DB5QCHY2N-birch-pp;UN;1,00;79,90;79,90;159,80;0,00;0,00;0,00
+66;31/05/2025;Serra;ES;Camiseta 5 ;Rosewood;P;F9WQ4MBAN-rosewood-p;UN;1,00;79,90;79,90;71,91;0,00;7,99;0,00
+67;02/06/2025;Carapicuíba;SP;Camiseta 5 ;Winter Hazel;M;F9WQ4MBAN-winter-hazel-m;UN;1,00;79,90;79,90;143,82;0,00;15,98;0,00
+67;02/06/2025;Carapicuíba;SP;Camiseta 5 ;Rosewood;PP;F9WQ4MBAN-rosewood-pp;UN;1,00;79,90;79,90;143,82;0,00;15,98;0,00
+68;02/06/2025;Ouro Verde;SP;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;79,90;79,90;68,31;0,00;11,59;0,00
+69;04/06/2025;Biguaçu;SC;Camiseta 5 ;Rosewood;P;F9WQ4MBAN-rosewood-p;UN;1,00;79,90;79,90;82,81;14,50;11,59;0,00
+70;05/06/2025;Curitiba;PR;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;79,90;79,90;136,63;0,00;23,17;0,00
+70;05/06/2025;Curitiba;PR;Camiseta 5 ;Rosewood;P;F9WQ4MBAN-rosewood-p;UN;1,00;79,90;79,90;136,63;0,00;23,17;0,00
+71;06/06/2025;Aracruz;ES;Camiseta 5 ;Winter Hazel;P;F9WQ4MBAN-winter-hazel-p;UN;1,00;79,90;79,90;68,31;0,00;11,59;0,00
+72;06/06/2025;Matelândia;PR;Camiseta 5 ;Winter Hazel;P;F9WQ4MBAN-winter-hazel-p;UN;1,00;79,90;79,90;84,61;16,30;11,59;0,00
+73;07/06/2025;Paulista;PE;Camiseta 6 ;Birch;G;DB5QCHY2N-birch-g;UN;1,00;79,90;79,90;143,82;0,00;15,98;0,00
+73;07/06/2025;Paulista;PE;Camiseta 5 ;Winter Hazel;G;F9WQ4MBAN-winter-hazel-g;UN;1,00;79,90;79,90;143,82;0,00;15,98;0,00
+75;10/06/2025;Ribeirão Preto;SP;Camiseta 5 ;Rosewood;M;F9WQ4MBAN-rosewood-m;UN;1,00;79,90;79,90;75,90;0,00;4,00;0,00
+76;12/06/2025;Guarulhos;SP;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;79,90;79,90;75,90;0,00;4,00;0,00
+78;14/06/2025;Assis;SP;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;79,90;79,90;136,63;0,00;23,17;0,00
+78;14/06/2025;Assis;SP;Camiseta 5 ;Winter Hazel;G;F9WQ4MBAN-winter-hazel-g;UN;1,00;79,90;79,90;136,63;0,00;23,17;0,00
+80;15/06/2025;Turvolândia;MG;Camiseta 5 ;Winter Hazel;G;F9WQ4MBAN-winter-hazel-g;UN;1,00;79,90;79,90;68,31;0,00;11,59;0,00
+82;16/06/2025;Ubatuba;SP;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;79,90;79,90;68,31;0,00;11,59;0,00
+83;18/06/2025;Fortaleza;CE;Camiseta 5 ;Winter Hazel;G;F9WQ4MBAN-winter-hazel-g;UN;1,00;79,90;79,90;89,72;17,81;7,99;0,00
+84;19/06/2025;Curitiba;PR;Camiseta 5 ;Rosewood;M;F9WQ4MBAN-rosewood-m;UN;1,00;79,90;79,90;84,67;12,76;7,99;0,00
+88;22/06/2025;Fortaleza;CE;Camiseta 5 ;Rosewood;P;F9WQ4MBAN-rosewood-p;UN;1,00;79,90;79,90;89,72;17,81;7,99;0,00
+89;22/06/2025;Bela Vista de Goiás;GO;Camiseta 5 ;Winter Hazel;M;F9WQ4MBAN-winter-hazel-m;UN;1,00;79,90;79,90;105,39;33,48;7,99;0,00
+90;23/06/2025;;;Camiseta 7 ;Preto;G;DEZ5DA5BN-preto-g;UN;1,00;87,60;87,60;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 6 ;Winter Hazel;PP;DB5QCHY2N-winter-hazel-pp;UN;1,00;0,00;0,00;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 5 ;Winter Hazel;G;F9WQ4MBAN-winter-hazel-g;UN;1,00;0,00;0,00;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 5 ;Winter Hazel;PP;F9WQ4MBAN-winter-hazel-pp;UN;1,00;40,00;40,00;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 7 ;Preto;PP;DEZ5DA5BN-preto-pp;UN;1,00;0,00;0,00;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 3 ;Aths Special;PP;V6Z4K6DD8-aths-special-pp;UN;1,00;40,00;40,00;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 4 ;Preto;PP;89FWN5UNR-preto-pp;UN;1,00;40,00;40,00;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 1 ;Preto;PP;84LEAW8C4-preto-pp;UN;1,00;0,00;0,00;192,00;0,00;15,60;0,00
+90;23/06/2025;;;Camiseta 2 ;Preto;PP;4HGUZV2ZG-preto-pp;UN;1,00;0,00;0,00;192,00;0,00;15,60;0,00
+92;27/06/2025;Osasco;SP;Camiseta 2 ;Aths Special;M;4HGUZV2ZG-aths-special-m;UN;1,00;84,65;84,65;72,38;0,00;12,27;0,00
+93;28/06/2025;Limoeiro do Norte;CE;Camiseta 1 ;Preto;GG;84LEAW8C4-preto-gg;UN;1,00;67,72;67,72;240,37;0,00;26,71;0,00
+93;28/06/2025;Limoeiro do Norte;CE;Camiseta 3 ;Aths Special;GG;V6Z4K6DD8-aths-special-xg;UN;1,00;67,72;67,72;240,37;0,00;26,71;0,00
+93;28/06/2025;Limoeiro do Norte;CE;Camiseta 7 ;Preto;GG;DEZ5DA5BN-preto-gg;UN;1,00;63,92;63,92;240,37;0,00;26,71;0,00
+93;28/06/2025;Limoeiro do Norte;CE;Camiseta 2 ;Preto;GG;4HGUZV2ZG-preto-gg;UN;1,00;67,72;67,72;240,37;0,00;26,71;0,00
+94;03/07/2025;Cachoeiro de Itapemirim;ES;Camiseta 5 ;Winter Hazel;PP;F9WQ4MBAN-winter-hazel-pp;UN;1,00;79,90;79,90;161,97;18,15;15,98;0,00
+94;03/07/2025;Cachoeiro de Itapemirim;ES;Camiseta 5 ;Winter Hazel;GG;F9WQ4MBAN-winter-hazel-gg;UN;1,00;79,90;79,90;161,97;18,15;15,98;0,00
+95;03/07/2025;Salvador;BA;Camiseta 4 ;Aths Special;M;89FWN5UNR-aths-special-m;UN;1,00;89,65;89,65;170,29;17,70;16,96;0,00
+95;03/07/2025;Salvador;BA;Camiseta 5 ;Rosewood;M;F9WQ4MBAN-rosewood-m;UN;1,00;79,90;79,90;170,29;17,70;16,96;0,00
+96;08/07/2025;Cachoeiro de Itapemirim;ES;Camiseta 5 ;Winter Hazel;M;F9WQ4MBAN-winter-hazel-m;UN;1,00;79,90;79,90;92,93;21,02;7,99;0,00
+97;10/07/2025;Belo Horizonte;MG;Camiseta 2 ;Preto;M;4HGUZV2ZG-preto-m;UN;1,00;0,00;0,00;0,00;0,00;0,00;0,00
+97;10/07/2025;Belo Horizonte;MG;Camiseta 1 ;Preto;M;84LEAW8C4-preto-m;UN;1,00;0,00;0,00;0,00;0,00;0,00;0,00
+97;10/07/2025;Belo Horizonte;MG;Camiseta 3 ;Rosewood;M;V6Z4K6DD8-rosewood-m;UN;1,00;0,00;0,00;0,00;0,00;0,00;0,00
+97;10/07/2025;Belo Horizonte;MG;Camiseta 4 ;Preto;M;89FWN5UNR-preto-m;UN;1,00;0,00;0,00;0,00;0,00;0,00;0,00
+99;15/07/2025;Fortaleza;CE;Camiseta 3 ;Rosewood;M;V6Z4K6DD8-rosewood-m;UN;1,00;84,65;84,65;98,60;18,18;4,23;0,00
+100;15/07/2025;Capelinha;MG;Camiseta 6 ;Birch;G;DB5QCHY2N-birch-g;UN;1,00;79,90;79,90;87,39;15,48;7,99;0,00
+101;20/07/2025;Americana;SP;Camiseta 1 ;Aths Special;G;84LEAW8C4-aths-special-g;UN;1,00;84,65;84,65;93,87;13,45;4,23;0,00
+104;01/08/2025;Paulistana;PI;Camiseta 5 ;Rosewood;G;F9WQ4MBAN-rosewood-g;UN;1,00;79,90;79,90;254,20;0,00;0,00;0,00
+104;01/08/2025;Paulistana;PI;Camiseta 4 ;Aths Special;G;89FWN5UNR-aths-special-g;UN;1,00;89,65;89,65;254,20;0,00;0,00;0,00
+104;01/08/2025;Paulistana;PI;Camiseta 2 ;Aths Special;G;4HGUZV2ZG-aths-special-g;UN;1,00;84,65;84,65;254,20;0,00;0,00;0,00
+105;06/08/2025;Curitiba;PR;Camiseta 5 ;Rosewood;M;F9WQ4MBAN-rosewood-m;UN;1,00;79,90;79,90;86,98;15,07;7,99;0,00
+106;08/08/2025;São Raimundo Nonato;PI;Camiseta 1 ;Preto;M;84LEAW8C4-preto-m;UN;1,00;84,65;84,65;296,19;0,00;32,91;0,00
+106;08/08/2025;São Raimundo Nonato;PI;Camiseta 3 ;Aths Special;M;V6Z4K6DD8-aths-special-m;UN;1,00;84,65;84,65;296,19;0,00;32,91;0,00
+106;08/08/2025;São Raimundo Nonato;PI;Camiseta 6 ;Birch;M;DB5QCHY2N-birch-m;UN;1,00;79,90;79,90;296,19;0,00;32,91;0,00
+106;08/08/2025;São Raimundo Nonato;PI;Camiseta 5 ;Rosewood;M;F9WQ4MBAN-rosewood-m;UN;1,00;79,90;79,90;296,19;0,00;32,91;0,00
+107;16/08/2025;São Leopoldo;RS;Camiseta 5 ;Winter Hazel;PP;F9WQ4MBAN-winter-hazel-pp;UN;1,00;79,90;79,90;88,62;16,71;7,99;0,00
+108;21/08/2025;Santana de Parnaíba;SP;Camiseta 5 ;Rosewood;M;F9WQ4MBAN-rosewood-m;UN;1,00;79,90;79,90;82,25;13,94;11,59;0,00
+109;15/12/2025;Sorocaba;SP;Camiseta 5 ;Winter Hazel;M;F9WQ4MBAN-winter-hazel-m;UN;1,00;79,90;79,90;87,13;15,22;7,99;0,00
